@@ -40,6 +40,9 @@ flowchart TB
   Vector --> DeepSeek
 ```
 
+## Demo 
+<img width="1836" height="861" alt="image" src="https://github.com/user-attachments/assets/d7fd7e4b-6989-4a9d-8102-8bb2d80d1ba5" />
+
 ## Memory engines
 
 | Engine     | Entry point                   | Port   | Storage                          | User scoping      |
